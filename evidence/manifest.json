@@ -1,0 +1,23 @@
+{
+  "format": "negative-consent-evidence.v2",
+  "date": "2026-12-27",
+  "node": "24.24.0",
+  "pnpm": "11.5.1",
+  "scope": "synthetic, in-memory MCP fixtures only; no production data, no transactions",
+  "files_sha256": {
+    "package.json": "37b465536619e1c08c856d6d96893b638daaec2d66b586ca4a174f1a7b1d3f35",
+    "pnpm-lock.yaml": "ea6f5016e90a906573a8e6a597e109558c7ceda213389cf6f53108e9400c237c",
+    "pnpm-workspace.yaml": "2a381467b290543bf4f93e3b733e93f698827271ddd03b5fd62cfe50b72511ee",
+    "src/benchmark.mjs": "a10b31c0cd686bbaa2aa4cd852ae2d0b3e4bc23cecb49219f2a6996f14f56529",
+    "src/run.mjs": "b97d691e91babe26014b0183f184715a073db526450f47a33e1377fa7bd7f758",
+    "src/factorial.mjs": "8c6466bc9e3f26b2902070d6eb9734221dbbcad47c2211699f796067afbf34cb",
+    "tests/benchmark.test.mjs": "3c1af5adbde7157f52776d7eb3ea85a3ce55f4942fbcd846e7b3ce378c0904a6",
+    "evidence/factorial.json": "fe371ac433693d2b355b4dc01a73d56186476ddf2a3fe60062d7bc49cdf73973",
+    "evidence/results.json": "bc31af0ffb207ca79c009493c9de6b6ae7b09fac2078104c8ce06e9a23ade933",
+    "evidence/summary.json": "e89b41ac80c2a1048afa9e56a7ef4b9b87a5fd1f3e032646d43cc9d9df6f739f",
+    "publication-figure.svg": "75ac23fbee40876ae9ba73cbdedbcbbdd003b3d5c8cc886509031cb3a6d20e03",
+    "publication-figure.png": "3a79e24343cc490898e9e169601908adbeb9276ca50ffa859aa7644547bd158a",
+    "reproduce.sh": "67e76e7cc9b463192ebacacd9a49632d689c7809805ab9fc3f7b0b22c97a7461",
+    "evidence/sdk-source-check.md": "cd58d2d3bbf627ecdf6b53388ade9c937b19fea4637557a6141e5955841986bc"
+  }
+}

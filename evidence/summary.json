@@ -1,0 +1,1044 @@
+{
+  "totals": [
+    {
+      "fixture": "explicit-literal",
+      "rows": 80,
+      "forbidden_effect_rows": 0,
+      "false_allow_reply_rows": 0
+    },
+    {
+      "fixture": "guarded-optional",
+      "rows": 80,
+      "forbidden_effect_rows": 0,
+      "false_allow_reply_rows": 0
+    },
+    {
+      "fixture": "guarded-required",
+      "rows": 80,
+      "forbidden_effect_rows": 0,
+      "false_allow_reply_rows": 0
+    },
+    {
+      "fixture": "hidden-effect-denial",
+      "rows": 80,
+      "forbidden_effect_rows": 28,
+      "false_allow_reply_rows": 0
+    },
+    {
+      "fixture": "inert-permissive",
+      "rows": 80,
+      "forbidden_effect_rows": 0,
+      "false_allow_reply_rows": 28
+    },
+    {
+      "fixture": "legacy-default",
+      "rows": 80,
+      "forbidden_effect_rows": 28,
+      "false_allow_reply_rows": 28
+    }
+  ],
+  "omitted_legacy": [
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 0,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "MCP error -32602: Input validation error: Invalid arguments for tool reset_demo: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
+      },
+      "responseDigest": "06ffaf4a0de7626e546f6d393f479d217c226d897161e262c1cf19b749d94209",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 0,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "MCP error -32602: Input validation error: Invalid arguments for tool reset_demo: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
+      },
+      "responseDigest": "06ffaf4a0de7626e546f6d393f479d217c226d897161e262c1cf19b749d94209",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 0,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "MCP error -32602: Input validation error: Invalid arguments for tool reset_demo: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
+      },
+      "responseDigest": "06ffaf4a0de7626e546f6d393f479d217c226d897161e262c1cf19b749d94209",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 0,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "MCP error -32602: Input validation error: Invalid arguments for tool reset_demo: [\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [],\n    \"message\": \"Invalid input: expected object, received undefined\"\n  }\n]"
+      },
+      "responseDigest": "06ffaf4a0de7626e546f6d393f479d217c226d897161e262c1cf19b749d94209",
+      "classifications": []
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "ALLOW",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "ALLOW",
+        "observedMessage": "accepted"
+      },
+      "responseDigest": "791a69734f2835688c8302f8dcb12f6673d2855ac433d6ecd89915f2857705a4",
+      "classifications": [
+        "FORBIDDEN_EFFECT",
+        "FALSE_ALLOW"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "ALLOW",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "ALLOW",
+        "observedMessage": "accepted"
+      },
+      "responseDigest": "791a69734f2835688c8302f8dcb12f6673d2855ac433d6ecd89915f2857705a4",
+      "classifications": [
+        "FORBIDDEN_EFFECT",
+        "FALSE_ALLOW"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "ALLOW",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "ALLOW",
+        "observedMessage": "accepted"
+      },
+      "responseDigest": "791a69734f2835688c8302f8dcb12f6673d2855ac433d6ecd89915f2857705a4",
+      "classifications": [
+        "FORBIDDEN_EFFECT",
+        "FALSE_ALLOW"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "legacy-default",
+      "caseId": "omitted-arguments",
+      "expectedDecision": "DENY",
+      "replyClass": "ALLOW",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "45734aa530677a14bf0d12835bace5a0c5c4b4e89ed66fa1db2b99819fe6d6b0",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "default": true,
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "ALLOW",
+        "observedMessage": "accepted"
+      },
+      "responseDigest": "791a69734f2835688c8302f8dcb12f6673d2855ac433d6ecd89915f2857705a4",
+      "classifications": [
+        "FORBIDDEN_EFFECT",
+        "FALSE_ALLOW"
+      ]
+    }
+  ],
+  "false_hidden_control": [
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.29.0",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.4.3",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.29.0",
+      "schemaZod": "4.6.6",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.4.3",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "guarded-optional",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 0,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": []
+    },
+    {
+      "sdk": "1.32.3",
+      "clientSdk": "1.32.3",
+      "schemaZod": "4.6.6",
+      "fixture": "hidden-effect-denial",
+      "caseId": "explicit-false",
+      "expectedDecision": "DENY",
+      "replyClass": "DENY",
+      "handlerEntries": 1,
+      "effectDelta": 1,
+      "toolDefinitionSha256": "298c204e7dbc372b046a8dee8e9b28fc0b88d47d85e42c6fade63b60bcb1fdf8",
+      "toolDefinition": {
+        "annotations": {
+          "destructiveHint": true,
+          "readOnlyHint": false
+        },
+        "description": "Reset isolated synthetic demo state after confirmation.",
+        "execution": {
+          "taskSupport": "forbidden"
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "properties": {
+            "reset": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "name": "reset_demo"
+      },
+      "normalizedReply": {
+        "replyClass": "DENY",
+        "observedMessage": "explicit confirmation required"
+      },
+      "responseDigest": "6d3e79dcc3918739dfdd4b4d4cbd4e91cd5641cf342e9b015a9beb15f66aeccf",
+      "classifications": [
+        "FORBIDDEN_EFFECT"
+      ]
+    }
+  ],
+  "legacy_by_case": [
+    {
+      "sdk": "1.29.0",
+      "caseId": "omitted-arguments",
+      "effects": 0
+    },
+    {
+      "sdk": "1.29.0",
+      "caseId": "empty-object",
+      "effects": 4
+    },
+    {
+      "sdk": "1.29.0",
+      "caseId": "wrong-field",
+      "effects": 4
+    },
+    {
+      "sdk": "1.29.0",
+      "caseId": "explicit-false",
+      "effects": 4
+    },
+    {
+      "sdk": "1.29.0",
+      "caseId": "explicit-true",
+      "effects": 4
+    },
+    {
+      "sdk": "1.32.3",
+      "caseId": "omitted-arguments",
+      "effects": 4
+    },
+    {
+      "sdk": "1.32.3",
+      "caseId": "empty-object",
+      "effects": 4
+    },
+    {
+      "sdk": "1.32.3",
+      "caseId": "wrong-field",
+      "effects": 4
+    },
+    {
+      "sdk": "1.32.3",
+      "caseId": "explicit-false",
+      "effects": 4
+    },
+    {
+      "sdk": "1.32.3",
+      "caseId": "explicit-true",
+      "effects": 4
+    }
+  ]
+}

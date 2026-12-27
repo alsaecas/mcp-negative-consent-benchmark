@@ -1,0 +1,19 @@
+✔ matrix is complete and unique (0.498958ms)
+✔ all explicit literal cases enforce expected decision and no forbidden effects (0.099ms)
+✔ all guarded optional cases enforce consent and no unexpected effects (0.052959ms)
+✔ actual SDK upgrade changes omitted argument behavior (0.057833ms)
+✔ both versions ignore explicit false in defective legacy handler (0.049083ms)
+✔ same advertised definition and same denial response can hide forbidden effect (0.599ms)
+✔ positive controls allow exactly one effect (0.09575ms)
+✔ definition hash canonical key ordering is stable (0.095ms)
+✔ full 2×2×2×6×10 factorial confirms SDK-side omitted-argument regression (146.879583ms)
+✔ inert control proves successful reply and handler entry are not proof of effect (0.134042ms)
+✔ literal prevents handler entry on every rejected input (0.058833ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 456.284458

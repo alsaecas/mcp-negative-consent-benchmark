@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#0B1926"/>
+<path d="M0 0H1080V12H0Z" fill="#77F3C1"/>
+<g font-family="Arial, sans-serif">
+  <text x="64" y="78" fill="#77F3C1" font-size="24" font-weight="700" letter-spacing="3">MCP · EMPIRICAL RESEARCH</text>
+  <text x="64" y="160" fill="#F7FAFC" font-size="61" font-weight="700">Defaults are</text>
+  <text x="64" y="231" fill="#F7FAFC" font-size="61" font-weight="700">not consent.</text>
+  <text x="64" y="287" fill="#B8C6D4" font-size="28">Same tool definition hash. Different effects.</text>
+  <rect x="64" y="336" width="952" height="120" rx="18" fill="#142A3D" stroke="#294257"/>
+  <text x="89" y="370" font-size="20" fill="#B8C6D4" font-weight="700" letter-spacing="1">FACTORIAL TEST MATRIX</text>
+  <text x="89" y="420" fill="#FFFFFF" font-size="44" font-weight="700">480</text><text x="191" y="418" fill="#B8C6D4" font-size="24">in-memory MCP calls</text>
+  <text x="667" y="419" fill="#77F3C1" font-size="25" font-weight="700">2 × 2 × 2 × 6 × 10</text>
+  <text x="64" y="512" font-size="24" font-weight="700" fill="#F7FAFC">01  OMITTED ARGUMENTS · LEGACY HANDLER</text>
+  <rect x="64" y="541" width="460" height="220" rx="18" fill="#142A3D" stroke="#2E5360"/>
+  <text x="90" y="586" font-size="24" font-weight="700" fill="#B8C6D4">MCP SDK 1.29.0</text>
+  <text x="90" y="650" font-size="49" font-weight="700" fill="#77F3C1">DENY</text>
+  <text x="90" y="704" font-size="25" fill="#F7FAFC">0 / 4 calls produced an effect</text>
+  <rect x="556" y="541" width="460" height="220" rx="18" fill="#2B242A" stroke="#915654"/>
+  <text x="582" y="586" font-size="24" font-weight="700" fill="#D9B6B4">MCP SDK 1.32.3</text>
+  <text x="582" y="650" font-size="49" font-weight="700" fill="#FF9388">ALLOW</text>
+  <text x="582" y="704" font-size="25" fill="#F7FAFC">4 / 4 calls produced an effect</text>
+  <text x="64" y="809" font-size="22" fill="#B8C6D4">Empty inputs and explicit false caused effects in both SDKs.</text>
+  <text x="64" y="873" font-size="24" font-weight="700" fill="#F7FAFC">02  SAME DENIAL · DIFFERENT EFFECT</text>
+  <rect x="64" y="901" width="952" height="159" rx="18" fill="#142A3D" stroke="#294257"/>
+  <text x="89" y="944" fill="#F7FAFC" font-size="24">Guarded handler</text><text x="89" y="1014" fill="#77F3C1" font-weight="700" font-size="41">0 mock writes</text>
+  <path d="M540 918V1043" stroke="#345064" stroke-width="2"/>
+  <text x="566" y="944" fill="#F7FAFC" font-size="24">Deliberate negative control</text><text x="566" y="1014" fill="#FF9388" font-weight="700" font-size="41">1 mock write</text>
+  <text x="64" y="1111" fill="#77F3C1" font-size="30" font-weight="700">Assert effects, not only responses.</text>
+  <text x="64" y="1160" fill="#B8C6D4" font-size="24">Three consent-enforcing fixture variants:</text>
+  <text x="64" y="1202" fill="#F7FAFC" font-size="25" font-weight="700">240 cases · 0 forbidden effects</text>
+  <path d="M64 1234H1016" stroke="#345064"/>
+  <text x="64" y="1270" fill="#B8C6D4" font-size="19">Synthetic fixtures only · no production actions, real transactions or network</text>
+  <text x="64" y="1303" fill="#B8C6D4" font-size="19">No ecosystem prevalence claim · Alejandro Sáez Castells · Dec 2026</text>
+</g></svg>

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If referencing this study, please cite the specific repository commit."
+title: "Defaults Are Not Consent: A Negative-Consent Behavior Change Across MCP SDK Releases"
+authors:
+  - family-names: "Sáez Castells"
+    given-names: "Alejandro"
+date-released: 2026-12-27
+repository-code: "https://github.com/alsaecas/mcp-negative-consent-benchmark"
+type: software

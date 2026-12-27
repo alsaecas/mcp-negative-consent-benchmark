@@ -1,0 +1,1 @@
+{"name":"mcp-negative-consent-benchmark","private":true,"type":"module","packageManager":"pnpm@11.5.1","scripts":{"test":"node --test tests/*.test.mjs","bench":"node src/run.mjs"},"dependencies":{"mcp-new":"npm:@modelcontextprotocol/sdk@1.32.3","mcp-old":"npm:@modelcontextprotocol/sdk@1.29.0","zod":"4.6.6","zod-old":"npm:zod@4.4.3"}}
