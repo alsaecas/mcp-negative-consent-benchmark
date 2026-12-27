@@ -2,6 +2,8 @@
 
 A reproducible, synthetic research artifact by Alejandro Sáez Castells. It is not a scanner, sandbox, permission engine, or guarantee of production safety. It never connects to real MCP servers, wallets, databases or external APIs. All effects are in-memory increments on synthetic fixture counters.
 
+**[Explore the live evidence matrix](https://mcp-negative-consent-benchmark.vercel.app)** — filter all 480 observations, inspect effect deltas and compare SDK versions.
+
 ## Reproduce
 
 - Node.js 24.24.0, pnpm 11.5.1; the committed candidate lockfile pins official TypeScript MCP SDK 1.29.0 and 1.32.3. `hono` is pinned to 4.13.26 to hold a shared transitive dependency common. No install scripts are run.
