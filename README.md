@@ -8,7 +8,8 @@ A reproducible, synthetic research artifact by Alejandro Sáez Castells. It is n
 
 - Node.js 24.24.0, pnpm 11.5.1; the committed candidate lockfile pins official TypeScript MCP SDK 1.29.0 and 1.32.3. `hono` is pinned to 4.13.26 to hold a shared transitive dependency common. No install scripts are run.
 - `pnpm install --frozen-lockfile --ignore-scripts` (requires access to npm for the initial install; use `--offline` after caching dependencies).
-- `pnpm test` — 11 test cases, including the complete factorial control.
+- `pnpm test` — benchmark tests (including the complete factorial control) and explorer integrity regression tests.
+- `node web/build-data.mjs` — rebuild the projected web dataset. The shared validator checks the complete factorial combinations, field shapes and internal classification consistency before writing or rendering. It does not authenticate evidence or recompute digests.
 - `node src/factorial.mjs > results.json` — 480 actual in-memory MCP calls, not simulated return values. Once dependencies are installed, there is no network or AI requirement.
 - `cmp results.json evidence/factorial.json` — byte-identical result on the verified repeat with Node 24.24.0.
 
